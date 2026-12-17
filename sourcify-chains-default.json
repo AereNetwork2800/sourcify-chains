@@ -4002,7 +4002,7 @@
         "type": "APIKeyRPC",
         "url": "https://lb.drpc.live/0g-galileo-testnet/{API_KEY}",
         "apiKeyEnvName": "DRPC_API_KEY",
-        "traceSupport": "debug_traceTransaction"
+        "traceSupport": "trace_transaction"
       }
     ]
   },
@@ -4271,7 +4271,8 @@
       {
         "type": "APIKeyRPC",
         "url": "https://lb.drpc.live/apechain-curtis/{API_KEY}",
-        "apiKeyEnvName": "DRPC_API_KEY"
+        "apiKeyEnvName": "DRPC_API_KEY",
+        "traceSupport": "debug_traceTransaction"
       }
     ]
   },
@@ -6161,7 +6162,7 @@
     "fetchContractCreationTxUsing": {
       "blockscoutApi": {
         "url": "https://gensyn-mainnet.explorer.alchemy.com/",
-        "proApi": true
+        "proApi": false
       }
     },
     "rpc": [
