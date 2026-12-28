@@ -595,7 +595,7 @@ async function main() {
     // Etherscan support comes from the Etherscan registry, or from a
     // chain-overrides opt-in (`etherscanApi.supported`) for Etherscan-compatible
     // explorers not in the registry — those carry a custom `url`.
-    // Registry chains always use the shared Etherscan API key. Custom explorers
+    // Registry chains take the name from etherscan-api-keys.json. Custom explorers
     // take an optional `apiKeyEnvName` from the override; if absent, the support
     // is generated without an API key (many, e.g. BattleChain, don't need one).
     let etherscanApi:
@@ -818,7 +818,10 @@ async function main() {
         output[chainIdStr] = {
           sourcifyName: prev.sourcifyName,
           supported: false,
-          discoveredBy: prev.discoveredBy ?? [],
+          // Etherscan does not list the chain any more, otherwise the chain
+          // would not be here. The sync step needs this to remove the entry
+          // from etherscan-api-keys.json.
+          discoveredBy: (prev.discoveredBy ?? []).filter((source) => source !== "etherscan"),
         };
       }
     }

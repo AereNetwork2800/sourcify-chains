@@ -2636,7 +2636,7 @@
     },
     "etherscanApi": {
       "supported": true,
-      "apiKeyEnvName": "ETHERSCAN_API_KEY"
+      "apiKeyEnvName": "ETHERSCAN_API_KEY_FRAXTAL"
     },
     "rpc": [
       {
@@ -3031,7 +3031,7 @@
     },
     "etherscanApi": {
       "supported": true,
-      "apiKeyEnvName": "ETHERSCAN_API_KEY"
+      "apiKeyEnvName": "ETHERSCAN_API_KEY_ROBINHOOD"
     },
     "rpc": [
       {
@@ -3087,7 +3087,7 @@
     },
     "etherscanApi": {
       "supported": true,
-      "apiKeyEnvName": "ETHERSCAN_API_KEY"
+      "apiKeyEnvName": "ETHERSCAN_API_KEY_WORLDCHAIN"
     },
     "rpc": [
       {
@@ -3910,7 +3910,7 @@
     },
     "etherscanApi": {
       "supported": true,
-      "apiKeyEnvName": "ETHERSCAN_API_KEY"
+      "apiKeyEnvName": "ETHERSCAN_API_KEY_SONIC"
     },
     "rpc": [
       {
@@ -5610,7 +5610,7 @@
     },
     "etherscanApi": {
       "supported": true,
-      "apiKeyEnvName": "ETHERSCAN_API_KEY"
+      "apiKeyEnvName": "ETHERSCAN_API_KEY_TAIKO"
     },
     "rpc": [
       {
@@ -6545,7 +6545,7 @@
     },
     "etherscanApi": {
       "supported": true,
-      "apiKeyEnvName": "ETHERSCAN_API_KEY"
+      "apiKeyEnvName": "ETHERSCAN_API_KEY_CELO"
     },
     "rpc": [
       {
